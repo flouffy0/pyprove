@@ -398,3 +398,10 @@ def test_classify_accepts_no_counterexample_for_positive_only() -> None:
     assert runner.classify(positive, "crosshair", "no_counterexample") == "ok"
     negative = next(case for case in corpus.cases if case.kind == "negative" and "crosshair" in case.expected)
     assert runner.classify(negative, "crosshair", "no_counterexample") == "mismatch"
+
+
+def test_classify_accepts_no_counterexample_for_unscripted_negative() -> None:
+    corpus = runner.load_corpus(CORPUS_ROOT)
+    case = next(case for case in corpus.cases if case.id == "typed_kernel_string_len_negative")
+    assert runner.classify(case, "crosshair", "no_counterexample") == "ok"
+    assert runner.classify(case, "crosshair", "proved") == "mismatch"
