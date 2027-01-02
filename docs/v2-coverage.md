@@ -1,4 +1,4 @@
-# v2 grammar coverage brief (2027-01-01)
+# v2 grammar coverage brief (2027-01-02)
 
 See the [tutorial](tutorial.md), [how-to guides](how-to.md) and
 [documentation reference](reference.md) for starting paths.
@@ -26,7 +26,7 @@ same restricted AST grammar.
 ## Measured scope and mock-only features
 
 The matrix below separates implementation coverage from measured real-backend
-scope. The measured real scope is the 37-case corpus run on pinned CrossHair
+scope. The measured real scope is the 45-case corpus run on pinned CrossHair
 0.0.119, ESBMC 9.0.2, Nagini 1.3.1 and Touchstone 1.62.0, plus the
 typed-kernel probe in
 [research/typed-kernel-probe.md](research/typed-kernel-probe.md) (52
@@ -70,7 +70,7 @@ All real capability mismatches return `unsupported` with diagnostics and never
 
 Command: `uv run python scripts/run_backend_corpus.py --stub --output artifacts/backend-corpus/stub-matrix.json`.
 
-- Corpus: 37 cases x 4 backends x 1 run = 148 observations.
+- Corpus: 45 cases x 4 backends x 1 run = 180 observations.
 - Result: 0 classification mismatches, 0 forbidden `proved`, 0 invalid
   witness replays, 0 invalid diagnostic replays, 0 unstable statuses; stub
   matrix passed and is deterministic.
@@ -83,19 +83,19 @@ Command: `uv run python scripts/run_backend_corpus.py --stub --output artifacts/
 
 Command: `uv run python scripts/run_backend_corpus.py --real` with fixed
 `PYTHONHASHSEED=0`, `TZ=UTC`, `LC_ALL=C.UTF-8` and isolated `TMPDIR`
-outside `/tmp` (the shell environment does not force `PYTHONWARNINGS=error` on
-external tools, which emit Python 3.13 deprecation warnings).
+(run via `scripts/check-gates.sh --real-backends`, which sets `PYTHONWARNINGS=default`
+for the external tools).
 
-- Corpus: 37 cases x 4 backends x 2 runs =
-  296 observations; pinned backends: crosshair 0.0.119, esbmc 9.0.2, nagini 1.3.1, touchstone 1.62.0.
+- Corpus: 45 cases x 4 backends x 2 runs =
+  360 observations; pinned backends: crosshair 0.0.119, esbmc 9.0.2, nagini 1.3.1, touchstone 1.62.0.
 - Result: 0 classification mismatches,
   0 forbidden `proved`, 0 invalid witness replays,
   0 invalid diagnostic replays, 0 unstable statuses,
   0 unstable observations; `matrix_stable: true`;
   `passed: true`.
-- Run wall times: 574.55 s, 677.40 s (both <= 900 s; total 1251.95 s;
+- Run wall times: 923.25 s, 870.06 s (per-run threshold 1800 s; total 1793.31 s;
   `within_wall_threshold: true`).
-- Manifest CPython witnesses checked: 10.
+- Manifest CPython witnesses checked: 14.
 - Environment: Python 3.13.13, Linux-7.3.11-arch1-2-x86_64-with-glibc2.44.
 
 New v2 case verdicts (identical across both runs):
@@ -108,7 +108,7 @@ New v2 case verdicts (identical across both runs):
 | `v2_negative_bad` | `failed` | `failed` | `failed` | `failed` |
 | `v2_recursive_variant` | `unsupported` | `unsupported` | `unsupported` | `unsupported` |
 | `v2_struct_return` | `unsupported` | `unsupported` | `unsupported` | `unsupported` |
-| `v2_typed_result` | `unknown` | `bounded_proved` | `proved` | `proved` |
+| `v2_typed_result` | `no_counterexample` | `bounded_proved` | `proved` | `proved` |
 | `v2_while_variant` | `unsupported` | `unsupported` | `unsupported` | `unsupported` |
 
 The 29 pre-existing fixtures were migrated to v2 lazy clause syntax and

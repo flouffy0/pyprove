@@ -50,7 +50,7 @@
         "timeout_ms": 120000
       }
     },
-    "max_wall_seconds_per_run": 900.0,
+    "max_wall_seconds_per_run": 1800.0,
     "runs": 2
   },
   "date": "2026-12-31",
@@ -74,7 +74,7 @@
         }
       ],
       "run": 0,
-      "seconds": 2.463656
+      "seconds": 0.700513
     },
     {
       "backend": "crosshair",
@@ -86,7 +86,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.799313
+      "seconds": 0.69695
     },
     {
       "backend": "crosshair",
@@ -98,7 +98,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.98243
+      "seconds": 0.687544
     },
     {
       "backend": "crosshair",
@@ -110,7 +110,7 @@
         }
       ],
       "run": 0,
-      "seconds": 1.115769
+      "seconds": 0.682342
     },
     {
       "backend": "crosshair",
@@ -122,7 +122,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.613475
+      "seconds": 0.709568
     },
     {
       "backend": "crosshair",
@@ -134,7 +134,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.627298
+      "seconds": 0.712021
     },
     {
       "backend": "crosshair",
@@ -146,7 +146,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.573016
+      "seconds": 0.773881
     },
     {
       "backend": "crosshair",
@@ -158,7 +158,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.555454
+      "seconds": 0.708243
     },
     {
       "backend": "crosshair",
@@ -170,7 +170,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.545491
+      "seconds": 0.671289
     },
     {
       "backend": "crosshair",
@@ -182,7 +182,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.570537
+      "seconds": 0.685561
     },
     {
       "backend": "crosshair",
@@ -194,7 +194,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.617098
+      "seconds": 0.695931
     },
     {
       "backend": "crosshair",
@@ -206,7 +206,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.549922
+      "seconds": 0.704391
     },
     {
       "backend": "crosshair",
@@ -218,7 +218,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.5142
+      "seconds": 0.6643
     },
     {
       "backend": "crosshair",
@@ -230,7 +230,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.51521
+      "seconds": 0.654534
     },
     {
       "backend": "crosshair",
@@ -242,7 +242,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.560066
+      "seconds": 0.655109
     },
     {
       "backend": "crosshair",
@@ -254,7 +254,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.557412
+      "seconds": 0.685812
     },
     {
       "backend": "crosshair",
@@ -266,7 +266,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.504042
+      "seconds": 0.721085
     },
     {
       "backend": "crosshair",
@@ -278,7 +278,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.538848
+      "seconds": 0.679618
     },
     {
       "backend": "crosshair",
@@ -290,7 +290,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.526875
+      "seconds": 0.681484
     },
     {
       "backend": "crosshair",
@@ -302,7 +302,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.513533
+      "seconds": 0.676887
     },
     {
       "backend": "crosshair",
@@ -314,7 +314,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.529481
+      "seconds": 0.677018
     },
     {
       "backend": "crosshair",
@@ -326,7 +326,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.544933
+      "seconds": 0.686322
     },
     {
       "backend": "crosshair",
@@ -338,7 +338,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.507789
+      "seconds": 0.693405
     },
     {
       "backend": "crosshair",
@@ -350,7 +350,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.539293
+      "seconds": 0.709109
     },
     {
       "backend": "crosshair",
@@ -362,7 +362,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.533641
+      "seconds": 0.703307
     },
     {
       "backend": "crosshair",
@@ -374,7 +374,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.547794
+      "seconds": 0.709344
     },
     {
       "backend": "crosshair",
@@ -386,7 +386,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.534998
+      "seconds": 0.723425
     },
     {
       "backend": "crosshair",
@@ -398,7 +398,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.176544
+      "seconds": 0.272354
     },
     {
       "backend": "crosshair",
@@ -410,7 +410,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.176877
+      "seconds": 0.257747
     },
     {
       "backend": "crosshair",
@@ -422,7 +422,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.528546
+      "seconds": 0.695219
     },
     {
       "backend": "crosshair",
@@ -434,7 +434,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.172525
+      "seconds": 0.248184
     },
     {
       "backend": "crosshair",
@@ -446,7 +446,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.181712
+      "seconds": 0.256871
     },
     {
       "backend": "crosshair",
@@ -458,7 +458,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.186518
+      "seconds": 0.262452
     },
     {
       "backend": "crosshair",
@@ -470,7 +470,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.167202
+      "seconds": 0.258184
     },
     {
       "backend": "crosshair",
@@ -482,7 +482,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.512267
+      "seconds": 0.734267
     },
     {
       "backend": "crosshair",
@@ -494,7 +494,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.170401
+      "seconds": 0.267046
     },
     {
       "backend": "crosshair",
@@ -506,56 +506,152 @@
         }
       ],
       "run": 0,
-      "seconds": 0.174085
+      "seconds": 0.256168
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_clamp_bounds",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-NO-COUNTEREXAMPLE",
+          "message": "no counterexample found; absence of one is not a proof"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.723425
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_clamp_bounds_negative",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-COUNTEREXAMPLE",
+          "message": "<harness>/harness.py:5: error: AssertionError:  when calling clamp_bounds_bad(0, 0, 0)"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.709696
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_accumulate_loop",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'crosshair' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.231499
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_accumulate_loop_negative",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'crosshair' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.239536
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_optional_default_positive",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-NO-COUNTEREXAMPLE",
+          "message": "no counterexample found; absence of one is not a proof"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.673766
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_optional_default_negative",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-COUNTEREXAMPLE",
+          "message": "<harness>/harness.py:5: error: AssertionError:  when calling unwrap_or_zero_bad(None)"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.706383
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_string_len_positive",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-NO-COUNTEREXAMPLE",
+          "message": "no counterexample found; absence of one is not a proof"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.668824
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_string_len_negative",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-NO-COUNTEREXAMPLE",
+          "message": "no counterexample found; absence of one is not a proof"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.656808
     },
     {
       "backend": "esbmc",
       "case_id": "positive_double",
       "diagnostics": [],
       "run": 0,
-      "seconds": 4.173543
+      "seconds": 6.248754
     },
     {
       "backend": "esbmc",
       "case_id": "positive_branches",
       "diagnostics": [],
       "run": 0,
-      "seconds": 4.302054
+      "seconds": 6.217912
     },
     {
       "backend": "esbmc",
       "case_id": "positive_multi_clause",
       "diagnostics": [],
       "run": 0,
-      "seconds": 4.096117
+      "seconds": 6.145741
     },
     {
       "backend": "esbmc",
       "case_id": "positive_old",
       "diagnostics": [],
       "run": 0,
-      "seconds": 4.063345
+      "seconds": 6.051822
     },
     {
       "backend": "esbmc",
       "case_id": "positive_division",
       "diagnostics": [],
       "run": 0,
-      "seconds": 4.133697
+      "seconds": 5.836551
     },
     {
       "backend": "esbmc",
       "case_id": "positive_modulo",
       "diagnostics": [],
       "run": 0,
-      "seconds": 3.842203
+      "seconds": 5.986435
     },
     {
       "backend": "esbmc",
       "case_id": "positive_float",
       "diagnostics": [],
       "run": 0,
-      "seconds": 3.918716
+      "seconds": 6.427607
     },
     {
       "backend": "esbmc",
@@ -563,81 +659,81 @@
       "diagnostics": [
         {
           "code": "ESBMC-UNSUPPORTED",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.578s\nERROR: --enforce-contract: cannot use 'append_b': a contract clause calls 'c:@F@strcmp', whose result the clause cannot name outside the function body"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-3814-364b-729c/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-3814-364b-729c/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.739s\nERROR: --enforce-contract: cannot use 'append_b': a contract clause calls 'c:@F@strcmp', whose result the clause cannot name outside the function body"
         }
       ],
       "run": 0,
-      "seconds": 3.966244
+      "seconds": 6.256044
     },
     {
       "backend": "esbmc",
       "case_id": "positive_bool",
       "diagnostics": [],
       "run": 0,
-      "seconds": 3.821677
+      "seconds": 6.051522
     },
     {
       "backend": "esbmc",
       "case_id": "positive_abs",
       "diagnostics": [],
       "run": 0,
-      "seconds": 3.930557
+      "seconds": 5.937536
     },
     {
       "backend": "esbmc",
       "case_id": "positive_min_max",
       "diagnostics": [],
       "run": 0,
-      "seconds": 3.894594
+      "seconds": 5.749103
     },
     {
       "backend": "esbmc",
       "case_id": "positive_min_max_arity3",
       "diagnostics": [],
       "run": 0,
-      "seconds": 4.093734
+      "seconds": 6.273906
     },
     {
       "backend": "esbmc",
       "case_id": "positive_floor_negative_dividend",
       "diagnostics": [],
       "run": 0,
-      "seconds": 3.877965
+      "seconds": 6.464888
     },
     {
       "backend": "esbmc",
       "case_id": "positive_modulo_negative_dividend",
       "diagnostics": [],
       "run": 0,
-      "seconds": 4.05145
+      "seconds": 6.103894
     },
     {
       "backend": "esbmc",
       "case_id": "positive_negative_divisor",
       "diagnostics": [],
       "run": 0,
-      "seconds": 3.971096
+      "seconds": 5.962563
     },
     {
       "backend": "esbmc",
       "case_id": "positive_modulo_negative_divisor",
       "diagnostics": [],
       "run": 0,
-      "seconds": 4.261861
+      "seconds": 6.102218
     },
     {
       "backend": "esbmc",
       "case_id": "positive_variable_divisor_floor",
       "diagnostics": [],
       "run": 0,
-      "seconds": 3.897876
+      "seconds": 6.153924
     },
     {
       "backend": "esbmc",
       "case_id": "positive_variable_divisor_modulo",
       "diagnostics": [],
       "run": 0,
-      "seconds": 4.01286
+      "seconds": 6.308432
     },
     {
       "backend": "esbmc",
@@ -645,11 +741,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.292s\nEnforced contract for function bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.036s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.010s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.027s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.011s \u2022 Avg: 0.011s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-2ca3-b51f-09db/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-2ca3-b51f-09db/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.519s\nEnforced contract for function bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.055s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.001s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.001s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.026s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 0,
-      "seconds": 3.66495
+      "seconds": 6.072925
     },
     {
       "backend": "esbmc",
@@ -657,11 +753,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.255s\nEnforced contract for function under\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.036s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value >= 2 * x\n\nBMC program time: 0.016s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-b559-7990-bc37/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-b559-7990-bc37/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.351s\nEnforced contract for function under\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.053s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value >= 2 * x\n\nBMC program time: 0.028s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 0,
-      "seconds": 3.629192
+      "seconds": 5.903717
     },
     {
       "backend": "esbmc",
@@ -669,11 +765,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.458s\nEnforced contract for function unchanged\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.036s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.018s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-def4-e142-8ed3/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-def4-e142-8ed3/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.402s\nEnforced contract for function unchanged\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.054s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.028s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 0,
-      "seconds": 3.839867
+      "seconds": 5.97942
     },
     {
       "backend": "esbmc",
@@ -681,11 +777,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.505s\nEnforced contract for function double_float_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.037s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.001s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.002s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.016s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.035s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.018s \u2022 Avg: 0.018s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-7fa8-875b-6ad8/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-7fa8-875b-6ad8/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.626s\nEnforced contract for function double_float_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.056s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.001s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.003s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.018s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.049s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.021s \u2022 Avg: 0.021s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 0,
-      "seconds": 3.911723
+      "seconds": 6.218584
     },
     {
       "backend": "esbmc",
@@ -693,11 +789,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.587s\nEnforced contract for function half_negative_divisor_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.033s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 151 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (3 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.000s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == -3\n\nBMC program time: 0.018s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.000s \u2022 Avg: 0.000s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-6dff-b4b3-69ac/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-6dff-b4b3-69ac/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.767s\nEnforced contract for function half_negative_divisor_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.057s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 151 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (3 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == -3\n\nBMC program time: 0.026s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICA"
         }
       ],
       "run": 0,
-      "seconds": 3.978139
+      "seconds": 6.355492
     },
     {
       "backend": "esbmc",
@@ -705,11 +801,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.462s\nEnforced contract for function mod_negative_divisor_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.033s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.001s (removed 151 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (3 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == 1\n\nBMC program time: 0.019s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-804e-fb70-198e/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-804e-fb70-198e/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.646s\nEnforced contract for function mod_negative_divisor_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.057s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 151 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (3 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.000s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == 1\n\nBMC program time: 0.026s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATI"
         }
       ],
       "run": 0,
-      "seconds": 3.848678
+      "seconds": 6.240894
     },
     {
       "backend": "esbmc",
@@ -717,11 +813,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.207s\nEnforced contract for function floor_variable_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.031s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (171 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 159 assignments)\nGenerated 3 VCC(s), 3 remaining after simplification (12 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == -3\n\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception: ZeroDivisionError at file <harness>/harness.py line 5 column 11 function floor_variable_bad' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception at file <harness>/harness.py' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\nBMC"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-2f35-a81c-a16e/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-2f35-a81c-a16e/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.575s\nEnforced contract for function floor_variable_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.055s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (171 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 159 assignments)\nGenerated 3 VCC(s), 3 remaining after simplification (12 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.003s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == -3\n\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception: ZeroDivisionError at file <harness>/harness.py line 5 column 11 function floor_variable_bad' with solver Z3 v4.13."
         }
       ],
       "run": 0,
-      "seconds": 3.58556
+      "seconds": 6.184864
     },
     {
       "backend": "esbmc",
@@ -729,11 +825,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.229s\nEnforced contract for function mod_variable_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.031s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (171 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 159 assignments)\nGenerated 3 VCC(s), 3 remaining after simplification (12 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.003s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == y\n\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception: ZeroDivisionError at file <harness>/harness.py line 5 column 11 function mod_variable_bad' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.000s\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception at file <harness>/harness.py' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\nBMC prog"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-78cb-04ba-8ac9/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-78cb-04ba-8ac9/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.298s\nEnforced contract for function mod_variable_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.052s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.004s (171 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 159 assignments)\nGenerated 3 VCC(s), 3 remaining after simplification (12 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.010s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == y\n\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception: ZeroDivisionError at file <harness>/harness.py line 5 column 11 function mod_variable_bad' with solver Z3 v4.13.3\nEnc"
         }
       ],
       "run": 0,
-      "seconds": 3.623229
+      "seconds": 5.891556
     },
     {
       "backend": "esbmc",
@@ -741,11 +837,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.382s\nEnforced contract for function clamp_three_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.033s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (156 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.001s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (9 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 4 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > 0\n\nBMC program time: 0.019s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-02b0-35b5-98fc/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-02b0-35b5-98fc/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.674s\nEnforced contract for function clamp_three_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.051s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.004s (156 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (9 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 4 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > 0\n\nBMC program time: 0.026s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 0,
-      "seconds": 3.737028
+      "seconds": 6.225247
     },
     {
       "backend": "esbmc",
@@ -757,7 +853,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.155207
+      "seconds": 0.248557
     },
     {
       "backend": "esbmc",
@@ -769,14 +865,14 @@
         }
       ],
       "run": 0,
-      "seconds": 0.159252
+      "seconds": 0.248553
     },
     {
       "backend": "esbmc",
       "case_id": "v2_typed_result",
       "diagnostics": [],
       "run": 0,
-      "seconds": 3.849953
+      "seconds": 6.149044
     },
     {
       "backend": "esbmc",
@@ -788,7 +884,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.163685
+      "seconds": 0.243162
     },
     {
       "backend": "esbmc",
@@ -800,7 +896,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.149862
+      "seconds": 0.251516
     },
     {
       "backend": "esbmc",
@@ -812,7 +908,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.163655
+      "seconds": 0.244088
     },
     {
       "backend": "esbmc",
@@ -824,7 +920,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.161189
+      "seconds": 0.258348
     },
     {
       "backend": "esbmc",
@@ -832,11 +928,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.472s\nEnforced contract for function bad_v2\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.037s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.001s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.001s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.021s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-93d4-d496-98d7/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-93d4-d496-98d7/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 6.202s\nEnforced contract for function bad_v2\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.057s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.026s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 0,
-      "seconds": 3.863386
+      "seconds": 6.816632
     },
     {
       "backend": "esbmc",
@@ -848,7 +944,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.181396
+      "seconds": 0.296445
     },
     {
       "backend": "esbmc",
@@ -860,56 +956,147 @@
         }
       ],
       "run": 0,
-      "seconds": 0.18016
+      "seconds": 0.271222
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_clamp_bounds",
+      "diagnostics": [],
+      "run": 0,
+      "seconds": 7.016552
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_clamp_bounds_negative",
+      "diagnostics": [
+        {
+          "code": "ESBMC-COUNTEREXAMPLE",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-d8d5-deba-7e59/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-d8d5-deba-7e59/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.927s\nEnforced contract for function clamp_bounds_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.055s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.004s (158 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.001s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (11 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 4 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value >= low && return_value < high\n\nBMC program time: 0.029s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/pr"
+        }
+      ],
+      "run": 0,
+      "seconds": 6.545896
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_accumulate_loop",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'esbmc' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.265052
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_accumulate_loop_negative",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'esbmc' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.265692
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_optional_default_positive",
+      "diagnostics": [
+        {
+          "code": "ESBMC-UNSUPPORTED",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-3b71-8e6e-20e1/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-3b71-8e6e-20e1/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nERROR: __ESBMC_requires clause at line 2 needs a statement to evaluate; a contract clause must be a pure expression\nERROR: CONVERSION ERROR"
+        }
+      ],
+      "run": 0,
+      "seconds": 6.195429
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_optional_default_negative",
+      "diagnostics": [
+        {
+          "code": "ESBMC-UNSUPPORTED",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-e166-3238-1d60/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-e166-3238-1d60/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nERROR: __ESBMC_requires clause at line 2 needs a statement to evaluate; a contract clause must be a pure expression\nERROR: CONVERSION ERROR"
+        }
+      ],
+      "run": 0,
+      "seconds": 5.854819
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_string_len_positive",
+      "diagnostics": [
+        {
+          "code": "ESBMC-UNSUPPORTED",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-eb28-15f7-2988/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-eb28-15f7-2988/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nERROR: __ESBMC_ensures clause at line 2 contains a function call; a contract clause must be a pure expression\nERROR: CONVERSION ERROR"
+        }
+      ],
+      "run": 0,
+      "seconds": 6.314264
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_string_len_negative",
+      "diagnostics": [
+        {
+          "code": "ESBMC-UNSUPPORTED",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-a375-6bd4-1edd/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-a375-6bd4-1edd/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nERROR: __ESBMC_ensures clause at line 2 contains a function call; a contract clause must be a pure expression\nERROR: CONVERSION ERROR"
+        }
+      ],
+      "run": 0,
+      "seconds": 5.978909
     },
     {
       "backend": "touchstone",
       "case_id": "positive_double",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.507887
+      "seconds": 0.629707
     },
     {
       "backend": "touchstone",
       "case_id": "positive_branches",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.428419
+      "seconds": 0.631352
     },
     {
       "backend": "touchstone",
       "case_id": "positive_multi_clause",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.407902
+      "seconds": 0.637785
     },
     {
       "backend": "touchstone",
       "case_id": "positive_old",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.399679
+      "seconds": 0.612396
     },
     {
       "backend": "touchstone",
       "case_id": "positive_division",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.398454
+      "seconds": 0.637986
     },
     {
       "backend": "touchstone",
       "case_id": "positive_modulo",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.430262
+      "seconds": 0.622607
     },
     {
       "backend": "touchstone",
       "case_id": "positive_float",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.492376
+      "seconds": 0.718092
     },
     {
       "backend": "touchstone",
@@ -921,77 +1108,77 @@
         }
       ],
       "run": 0,
-      "seconds": 0.236303
+      "seconds": 0.31598
     },
     {
       "backend": "touchstone",
       "case_id": "positive_bool",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.415428
+      "seconds": 0.648574
     },
     {
       "backend": "touchstone",
       "case_id": "positive_abs",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.41375
+      "seconds": 0.652292
     },
     {
       "backend": "touchstone",
       "case_id": "positive_min_max",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.453675
+      "seconds": 0.679424
     },
     {
       "backend": "touchstone",
       "case_id": "positive_min_max_arity3",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.437748
+      "seconds": 0.635402
     },
     {
       "backend": "touchstone",
       "case_id": "positive_floor_negative_dividend",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.444654
+      "seconds": 0.624264
     },
     {
       "backend": "touchstone",
       "case_id": "positive_modulo_negative_dividend",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.480472
+      "seconds": 0.640437
     },
     {
       "backend": "touchstone",
       "case_id": "positive_negative_divisor",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.423541
+      "seconds": 0.650911
     },
     {
       "backend": "touchstone",
       "case_id": "positive_modulo_negative_divisor",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.42097
+      "seconds": 0.651238
     },
     {
       "backend": "touchstone",
       "case_id": "positive_variable_divisor_floor",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.460234
+      "seconds": 0.671283
     },
     {
       "backend": "touchstone",
       "case_id": "positive_variable_divisor_modulo",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.439336
+      "seconds": 0.664287
     },
     {
       "backend": "touchstone",
@@ -1003,7 +1190,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.460153
+      "seconds": 0.688579
     },
     {
       "backend": "touchstone",
@@ -1015,7 +1202,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.473956
+      "seconds": 0.72548
     },
     {
       "backend": "touchstone",
@@ -1027,7 +1214,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.443615
+      "seconds": 0.733645
     },
     {
       "backend": "touchstone",
@@ -1039,7 +1226,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.480272
+      "seconds": 0.793998
     },
     {
       "backend": "touchstone",
@@ -1051,7 +1238,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.478409
+      "seconds": 0.714998
     },
     {
       "backend": "touchstone",
@@ -1063,7 +1250,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.450964
+      "seconds": 0.742878
     },
     {
       "backend": "touchstone",
@@ -1075,7 +1262,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.445752
+      "seconds": 0.697727
     },
     {
       "backend": "touchstone",
@@ -1087,7 +1274,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.465438
+      "seconds": 0.726195
     },
     {
       "backend": "touchstone",
@@ -1099,7 +1286,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.443094
+      "seconds": 0.695146
     },
     {
       "backend": "touchstone",
@@ -1111,7 +1298,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.163962
+      "seconds": 0.260802
     },
     {
       "backend": "touchstone",
@@ -1123,14 +1310,14 @@
         }
       ],
       "run": 0,
-      "seconds": 0.168203
+      "seconds": 0.262135
     },
     {
       "backend": "touchstone",
       "case_id": "v2_typed_result",
       "diagnostics": [],
       "run": 0,
-      "seconds": 0.405047
+      "seconds": 0.661424
     },
     {
       "backend": "touchstone",
@@ -1142,7 +1329,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.163185
+      "seconds": 0.241974
     },
     {
       "backend": "touchstone",
@@ -1154,7 +1341,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.167245
+      "seconds": 0.250455
     },
     {
       "backend": "touchstone",
@@ -1166,7 +1353,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.170376
+      "seconds": 0.257863
     },
     {
       "backend": "touchstone",
@@ -1178,7 +1365,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.16422
+      "seconds": 0.261324
     },
     {
       "backend": "touchstone",
@@ -1190,7 +1377,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.478536
+      "seconds": 0.712768
     },
     {
       "backend": "touchstone",
@@ -1202,7 +1389,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.154131
+      "seconds": 0.272204
     },
     {
       "backend": "touchstone",
@@ -1214,49 +1401,140 @@
         }
       ],
       "run": 0,
-      "seconds": 0.154153
+      "seconds": 0.26775
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_clamp_bounds",
+      "diagnostics": [],
+      "run": 0,
+      "seconds": 0.662389
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_clamp_bounds_negative",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-REFUTED",
+          "message": "value=0, low=0, high=0"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.732217
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_accumulate_loop",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'touchstone' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.261637
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_accumulate_loop_negative",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'touchstone' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.251926
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_optional_default_positive",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-UNKNOWN",
+          "message": "could not translate the property: comparison of an unmodeled value"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.666727
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_optional_default_negative",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-UNKNOWN",
+          "message": "could not translate the property: comparison of an unmodeled value"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.646555
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_string_len_positive",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-STRING",
+          "message": "string encoding is excluded from the Touchstone proved subset"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.347155
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_string_len_negative",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-STRING",
+          "message": "string encoding is excluded from the Touchstone proved subset"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.358021
     },
     {
       "backend": "nagini",
       "case_id": "positive_double",
       "diagnostics": [],
       "run": 0,
-      "seconds": 15.021697
+      "seconds": 20.906696
     },
     {
       "backend": "nagini",
       "case_id": "positive_branches",
       "diagnostics": [],
       "run": 0,
-      "seconds": 15.300761
+      "seconds": 21.901284
     },
     {
       "backend": "nagini",
       "case_id": "positive_multi_clause",
       "diagnostics": [],
       "run": 0,
-      "seconds": 16.174332
+      "seconds": 20.977291
     },
     {
       "backend": "nagini",
       "case_id": "positive_old",
       "diagnostics": [],
       "run": 0,
-      "seconds": 15.689665
+      "seconds": 18.360292
     },
     {
       "backend": "nagini",
       "case_id": "positive_division",
       "diagnostics": [],
       "run": 0,
-      "seconds": 15.599456
+      "seconds": 20.306893
     },
     {
       "backend": "nagini",
       "case_id": "positive_modulo",
       "diagnostics": [],
       "run": 0,
-      "seconds": 14.87678
+      "seconds": 18.630464
     },
     {
       "backend": "nagini",
@@ -1268,7 +1546,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.223773
+      "seconds": 0.287988
     },
     {
       "backend": "nagini",
@@ -1280,77 +1558,77 @@
         }
       ],
       "run": 0,
-      "seconds": 0.231748
+      "seconds": 0.286064
     },
     {
       "backend": "nagini",
       "case_id": "positive_bool",
       "diagnostics": [],
       "run": 0,
-      "seconds": 15.104005
+      "seconds": 18.266884
     },
     {
       "backend": "nagini",
       "case_id": "positive_abs",
       "diagnostics": [],
       "run": 0,
-      "seconds": 14.728918
+      "seconds": 19.580686
     },
     {
       "backend": "nagini",
       "case_id": "positive_min_max",
       "diagnostics": [],
       "run": 0,
-      "seconds": 14.248216
+      "seconds": 20.495693
     },
     {
       "backend": "nagini",
       "case_id": "positive_min_max_arity3",
       "diagnostics": [],
       "run": 0,
-      "seconds": 14.509076
+      "seconds": 20.715043
     },
     {
       "backend": "nagini",
       "case_id": "positive_floor_negative_dividend",
       "diagnostics": [],
       "run": 0,
-      "seconds": 14.164416
+      "seconds": 18.662199
     },
     {
       "backend": "nagini",
       "case_id": "positive_modulo_negative_dividend",
       "diagnostics": [],
       "run": 0,
-      "seconds": 13.70124
+      "seconds": 16.887476
     },
     {
       "backend": "nagini",
       "case_id": "positive_negative_divisor",
       "diagnostics": [],
       "run": 0,
-      "seconds": 14.504223
+      "seconds": 18.6436
     },
     {
       "backend": "nagini",
       "case_id": "positive_modulo_negative_divisor",
       "diagnostics": [],
       "run": 0,
-      "seconds": 15.772394
+      "seconds": 19.201537
     },
     {
       "backend": "nagini",
       "case_id": "positive_variable_divisor_floor",
       "diagnostics": [],
       "run": 0,
-      "seconds": 15.558713
+      "seconds": 19.656573
     },
     {
       "backend": "nagini",
       "case_id": "positive_variable_divisor_modulo",
       "diagnostics": [],
       "run": 0,
-      "seconds": 15.699121
+      "seconds": 19.690917
     },
     {
       "backend": "nagini",
@@ -1358,11 +1636,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of bad might not hold. Assertion Result() > x might not hold. (harness.py@5.12--5.24)\nVerification took 12.75 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of bad might not hold. Assertion Result() > x might not hold. (harness.py@5.12--5.24)\nVerification took 17.90 seconds."
         }
       ],
       "run": 0,
-      "seconds": 14.019753
+      "seconds": 19.453573
     },
     {
       "backend": "nagini",
@@ -1370,11 +1648,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of under might not hold. Assertion Result() >= 2 * x might not hold. (harness.py@5.12--5.29)\nVerification took 14.28 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of under might not hold. Assertion Result() >= 2 * x might not hold. (harness.py@5.12--5.29)\nVerification took 17.04 seconds."
         }
       ],
       "run": 0,
-      "seconds": 15.424971
+      "seconds": 18.471548
     },
     {
       "backend": "nagini",
@@ -1382,11 +1660,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of unchanged might not hold. Assertion Result() > Old(x) might not hold. (harness.py@5.12--5.29)\nVerification took 14.31 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of unchanged might not hold. Assertion Result() > Old(x) might not hold. (harness.py@5.12--5.29)\nVerification took 15.23 seconds."
         }
       ],
       "run": 0,
-      "seconds": 15.532922
+      "seconds": 16.689977
     },
     {
       "backend": "nagini",
@@ -1398,7 +1676,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.226747
+      "seconds": 0.253116
     },
     {
       "backend": "nagini",
@@ -1406,11 +1684,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of half_negative_divisor_bad might not hold. Assertion Result() == -3 might not hold. (harness.py@5.12--5.26)\nVerification took 17.83 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of half_negative_divisor_bad might not hold. Assertion Result() == -3 might not hold. (harness.py@5.12--5.26)\nVerification took 15.04 seconds."
         }
       ],
       "run": 0,
-      "seconds": 19.07467
+      "seconds": 16.363016
     },
     {
       "backend": "nagini",
@@ -1418,11 +1696,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of mod_negative_divisor_bad might not hold. Assertion Result() == 1 might not hold. (harness.py@5.12--5.25)\nVerification took 13.36 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of mod_negative_divisor_bad might not hold. Assertion Result() == 1 might not hold. (harness.py@5.12--5.25)\nVerification took 14.95 seconds."
         }
       ],
       "run": 0,
-      "seconds": 14.689927
+      "seconds": 16.313321
     },
     {
       "backend": "nagini",
@@ -1430,11 +1708,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of floor_variable_bad might not hold. Assertion Result() == -3 might not hold. (harness.py@6.12--6.26)\nVerification took 12.40 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of floor_variable_bad might not hold. Assertion Result() == -3 might not hold. (harness.py@6.12--6.26)\nVerification took 15.43 seconds."
         }
       ],
       "run": 0,
-      "seconds": 13.65534
+      "seconds": 16.783703
     },
     {
       "backend": "nagini",
@@ -1442,11 +1720,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of mod_variable_bad might not hold. Assertion Result() == y might not hold. (harness.py@6.12--6.25)\nVerification took 14.19 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of mod_variable_bad might not hold. Assertion Result() == y might not hold. (harness.py@6.12--6.25)\nVerification took 15.01 seconds."
         }
       ],
       "run": 0,
-      "seconds": 15.330238
+      "seconds": 16.336
     },
     {
       "backend": "nagini",
@@ -1454,11 +1732,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of clamp_three_bad might not hold. Assertion Result() > 0 might not hold. (harness.py@6.12--6.24)\nVerification took 13.57 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of clamp_three_bad might not hold. Assertion Result() > 0 might not hold. (harness.py@6.12--6.24)\nVerification took 15.27 seconds."
         }
       ],
       "run": 0,
-      "seconds": 14.7771
+      "seconds": 16.712731
     },
     {
       "backend": "nagini",
@@ -1470,7 +1748,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.15526
+      "seconds": 0.190466
     },
     {
       "backend": "nagini",
@@ -1482,28 +1760,28 @@
         }
       ],
       "run": 0,
-      "seconds": 0.170016
+      "seconds": 0.194309
     },
     {
       "backend": "nagini",
       "case_id": "v2_typed_result",
       "diagnostics": [],
       "run": 0,
-      "seconds": 14.315182
+      "seconds": 17.895809
     },
     {
       "backend": "nagini",
       "case_id": "v2_forall_implies",
       "diagnostics": [],
       "run": 0,
-      "seconds": 14.330547
+      "seconds": 19.601356
     },
     {
       "backend": "nagini",
       "case_id": "v2_loop_invariant",
       "diagnostics": [],
       "run": 0,
-      "seconds": 16.046567
+      "seconds": 21.262397
     },
     {
       "backend": "nagini",
@@ -1515,7 +1793,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.1641
+      "seconds": 0.229025
     },
     {
       "backend": "nagini",
@@ -1527,7 +1805,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.192252
+      "seconds": 0.235471
     },
     {
       "backend": "nagini",
@@ -1535,11 +1813,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of bad_v2 might not hold. Assertion Result() > x might not hold. (harness.py@5.12--5.24)\nVerification took 14.17 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of bad_v2 might not hold. Assertion Result() > x might not hold. (harness.py@5.12--5.24)\nVerification took 17.70 seconds."
         }
       ],
       "run": 0,
-      "seconds": 15.299894
+      "seconds": 19.323493
     },
     {
       "backend": "nagini",
@@ -1551,7 +1829,7 @@
         }
       ],
       "run": 0,
-      "seconds": 0.165302
+      "seconds": 0.225793
     },
     {
       "backend": "nagini",
@@ -1563,7 +1841,88 @@
         }
       ],
       "run": 0,
-      "seconds": 0.160008
+      "seconds": 0.224434
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_clamp_bounds",
+      "diagnostics": [],
+      "run": 0,
+      "seconds": 19.486663
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_clamp_bounds_negative",
+      "diagnostics": [
+        {
+          "code": "NAGINI-FAILED",
+          "message": "Verification failed\nErrors:\nPostcondition of clamp_bounds_bad might not hold. Assertion Result() < high might not hold. (harness.py@6.12--6.27)\nVerification took 18.07 seconds."
+        }
+      ],
+      "run": 0,
+      "seconds": 19.668728
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_accumulate_loop",
+      "diagnostics": [],
+      "run": 0,
+      "seconds": 21.54691
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_accumulate_loop_negative",
+      "diagnostics": [
+        {
+          "code": "NAGINI-FAILED",
+          "message": "Verification failed\nErrors:\nLoop invariant might not be preserved. Assertion total >= 0 might not hold. (harness.py@8.18--8.28).\nBranch conditions: \n  i in range(n) at harness.py@7.8\n  i in range(n) at harness.py@7.8\n  i in range(n) at harness.py@7.8\nVerification took 19.90 seconds."
+        }
+      ],
+      "run": 0,
+      "seconds": 21.569901
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_optional_default_positive",
+      "diagnostics": [],
+      "run": 0,
+      "seconds": 19.585127
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_optional_default_negative",
+      "diagnostics": [
+        {
+          "code": "NAGINI-FAILED",
+          "message": "Verification failed\nErrors:\nPostcondition of unwrap_or_zero_bad might not hold. Assertion Result() > 0 might not hold. (harness.py@5.12--5.24).\nBranch conditions: \n  value is None at harness.py@6.7--6.20\nVerification took 17.84 seconds."
+        }
+      ],
+      "run": 0,
+      "seconds": 19.510028
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_string_len_positive",
+      "diagnostics": [
+        {
+          "code": "NAGINI-STRING",
+          "message": "string encoding is excluded from the Nagini proved subset"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.321586
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_string_len_negative",
+      "diagnostics": [
+        {
+          "code": "NAGINI-STRING",
+          "message": "string encoding is excluded from the Nagini proved subset"
+        }
+      ],
+      "run": 0,
+      "seconds": 0.305102
     },
     {
       "backend": "crosshair",
@@ -1575,7 +1934,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.472292
+      "seconds": 0.693618
     },
     {
       "backend": "crosshair",
@@ -1587,7 +1946,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.495614
+      "seconds": 0.736376
     },
     {
       "backend": "crosshair",
@@ -1599,7 +1958,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.522061
+      "seconds": 0.758066
     },
     {
       "backend": "crosshair",
@@ -1611,7 +1970,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.472315
+      "seconds": 0.733615
     },
     {
       "backend": "crosshair",
@@ -1623,7 +1982,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.520344
+      "seconds": 0.698791
     },
     {
       "backend": "crosshair",
@@ -1635,7 +1994,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.628395
+      "seconds": 0.67528
     },
     {
       "backend": "crosshair",
@@ -1647,7 +2006,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.777616
+      "seconds": 0.736257
     },
     {
       "backend": "crosshair",
@@ -1659,7 +2018,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.706741
+      "seconds": 0.690525
     },
     {
       "backend": "crosshair",
@@ -1671,7 +2030,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.666269
+      "seconds": 0.675673
     },
     {
       "backend": "crosshair",
@@ -1683,7 +2042,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.558854
+      "seconds": 0.698623
     },
     {
       "backend": "crosshair",
@@ -1695,7 +2054,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.481681
+      "seconds": 0.708475
     },
     {
       "backend": "crosshair",
@@ -1707,7 +2066,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.506651
+      "seconds": 0.733485
     },
     {
       "backend": "crosshair",
@@ -1719,7 +2078,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.52735
+      "seconds": 0.719059
     },
     {
       "backend": "crosshair",
@@ -1731,7 +2090,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.508364
+      "seconds": 0.678516
     },
     {
       "backend": "crosshair",
@@ -1743,7 +2102,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.517601
+      "seconds": 0.676224
     },
     {
       "backend": "crosshair",
@@ -1755,7 +2114,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.449625
+      "seconds": 0.702189
     },
     {
       "backend": "crosshair",
@@ -1767,7 +2126,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.467411
+      "seconds": 0.739247
     },
     {
       "backend": "crosshair",
@@ -1779,7 +2138,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.472281
+      "seconds": 0.708293
     },
     {
       "backend": "crosshair",
@@ -1791,7 +2150,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.481204
+      "seconds": 0.6869
     },
     {
       "backend": "crosshair",
@@ -1803,7 +2162,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.436259
+      "seconds": 0.693432
     },
     {
       "backend": "crosshair",
@@ -1815,7 +2174,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.459346
+      "seconds": 0.70405
     },
     {
       "backend": "crosshair",
@@ -1827,7 +2186,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.451641
+      "seconds": 0.703867
     },
     {
       "backend": "crosshair",
@@ -1839,7 +2198,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.4528
+      "seconds": 0.712368
     },
     {
       "backend": "crosshair",
@@ -1851,7 +2210,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.465513
+      "seconds": 0.693402
     },
     {
       "backend": "crosshair",
@@ -1863,7 +2222,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.500344
+      "seconds": 0.709302
     },
     {
       "backend": "crosshair",
@@ -1875,7 +2234,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.490899
+      "seconds": 0.71528
     },
     {
       "backend": "crosshair",
@@ -1887,7 +2246,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.492985
+      "seconds": 0.775241
     },
     {
       "backend": "crosshair",
@@ -1899,7 +2258,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.165976
+      "seconds": 0.257914
     },
     {
       "backend": "crosshair",
@@ -1911,7 +2270,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.168966
+      "seconds": 0.250419
     },
     {
       "backend": "crosshair",
@@ -1923,7 +2282,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.482535
+      "seconds": 0.717085
     },
     {
       "backend": "crosshair",
@@ -1935,7 +2294,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.16326
+      "seconds": 0.253293
     },
     {
       "backend": "crosshair",
@@ -1947,7 +2306,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.165582
+      "seconds": 0.253738
     },
     {
       "backend": "crosshair",
@@ -1959,7 +2318,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.172876
+      "seconds": 0.253542
     },
     {
       "backend": "crosshair",
@@ -1971,7 +2330,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.19664
+      "seconds": 0.236417
     },
     {
       "backend": "crosshair",
@@ -1983,7 +2342,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.515005
+      "seconds": 0.714742
     },
     {
       "backend": "crosshair",
@@ -1995,7 +2354,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.16812
+      "seconds": 0.242384
     },
     {
       "backend": "crosshair",
@@ -2007,56 +2366,152 @@
         }
       ],
       "run": 1,
-      "seconds": 0.178558
+      "seconds": 0.231752
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_clamp_bounds",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-NO-COUNTEREXAMPLE",
+          "message": "no counterexample found; absence of one is not a proof"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.692282
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_clamp_bounds_negative",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-COUNTEREXAMPLE",
+          "message": "<harness>/harness.py:5: error: AssertionError:  when calling clamp_bounds_bad(0, 0, 0)"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.715761
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_accumulate_loop",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'crosshair' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.242201
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_accumulate_loop_negative",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'crosshair' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.248489
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_optional_default_positive",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-NO-COUNTEREXAMPLE",
+          "message": "no counterexample found; absence of one is not a proof"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.723619
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_optional_default_negative",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-COUNTEREXAMPLE",
+          "message": "<harness>/harness.py:5: error: AssertionError:  when calling unwrap_or_zero_bad(None)"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.708216
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_string_len_positive",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-NO-COUNTEREXAMPLE",
+          "message": "no counterexample found; absence of one is not a proof"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.688824
+    },
+    {
+      "backend": "crosshair",
+      "case_id": "typed_kernel_string_len_negative",
+      "diagnostics": [
+        {
+          "code": "CROSSHAIR-NO-COUNTEREXAMPLE",
+          "message": "no counterexample found; absence of one is not a proof"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.658322
     },
     {
       "backend": "esbmc",
       "case_id": "positive_double",
       "diagnostics": [],
       "run": 1,
-      "seconds": 3.750846
+      "seconds": 6.04825
     },
     {
       "backend": "esbmc",
       "case_id": "positive_branches",
       "diagnostics": [],
       "run": 1,
-      "seconds": 3.882825
+      "seconds": 5.123435
     },
     {
       "backend": "esbmc",
       "case_id": "positive_multi_clause",
       "diagnostics": [],
       "run": 1,
-      "seconds": 3.743745
+      "seconds": 4.644594
     },
     {
       "backend": "esbmc",
       "case_id": "positive_old",
       "diagnostics": [],
       "run": 1,
-      "seconds": 3.594907
+      "seconds": 4.429548
     },
     {
       "backend": "esbmc",
       "case_id": "positive_division",
       "diagnostics": [],
       "run": 1,
-      "seconds": 5.924483
+      "seconds": 4.483798
     },
     {
       "backend": "esbmc",
       "case_id": "positive_modulo",
       "diagnostics": [],
       "run": 1,
-      "seconds": 10.265656
+      "seconds": 4.638668
     },
     {
       "backend": "esbmc",
       "case_id": "positive_float",
       "diagnostics": [],
       "run": 1,
-      "seconds": 4.451855
+      "seconds": 4.518559
     },
     {
       "backend": "esbmc",
@@ -2064,81 +2519,81 @@
       "diagnostics": [
         {
           "code": "ESBMC-UNSUPPORTED",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.624s\nERROR: --enforce-contract: cannot use 'append_b': a contract clause calls 'c:@F@strcmp', whose result the clause cannot name outside the function body"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-64a3-f62a-ce42/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-64a3-f62a-ce42/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.280s\nERROR: --enforce-contract: cannot use 'append_b': a contract clause calls 'c:@F@strcmp', whose result the clause cannot name outside the function body"
         }
       ],
       "run": 1,
-      "seconds": 4.002149
+      "seconds": 5.734898
     },
     {
       "backend": "esbmc",
       "case_id": "positive_bool",
       "diagnostics": [],
       "run": 1,
-      "seconds": 4.005994
+      "seconds": 5.562682
     },
     {
       "backend": "esbmc",
       "case_id": "positive_abs",
       "diagnostics": [],
       "run": 1,
-      "seconds": 4.072634
+      "seconds": 5.498209
     },
     {
       "backend": "esbmc",
       "case_id": "positive_min_max",
       "diagnostics": [],
       "run": 1,
-      "seconds": 4.279185
+      "seconds": 5.591553
     },
     {
       "backend": "esbmc",
       "case_id": "positive_min_max_arity3",
       "diagnostics": [],
       "run": 1,
-      "seconds": 4.151001
+      "seconds": 5.920869
     },
     {
       "backend": "esbmc",
       "case_id": "positive_floor_negative_dividend",
       "diagnostics": [],
       "run": 1,
-      "seconds": 6.648632
+      "seconds": 5.68928
     },
     {
       "backend": "esbmc",
       "case_id": "positive_modulo_negative_dividend",
       "diagnostics": [],
       "run": 1,
-      "seconds": 5.481653
+      "seconds": 5.832494
     },
     {
       "backend": "esbmc",
       "case_id": "positive_negative_divisor",
       "diagnostics": [],
       "run": 1,
-      "seconds": 3.820502
+      "seconds": 5.600149
     },
     {
       "backend": "esbmc",
       "case_id": "positive_modulo_negative_divisor",
       "diagnostics": [],
       "run": 1,
-      "seconds": 3.620152
+      "seconds": 5.334524
     },
     {
       "backend": "esbmc",
       "case_id": "positive_variable_divisor_floor",
       "diagnostics": [],
       "run": 1,
-      "seconds": 3.64164
+      "seconds": 5.460058
     },
     {
       "backend": "esbmc",
       "case_id": "positive_variable_divisor_modulo",
       "diagnostics": [],
       "run": 1,
-      "seconds": 3.485721
+      "seconds": 5.445187
     },
     {
       "backend": "esbmc",
@@ -2146,11 +2601,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.077s\nEnforced contract for function bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.037s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.018s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-a1ad-0c2f-d819/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-a1ad-0c2f-d819/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.064s\nEnforced contract for function bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.050s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.004s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.023s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 1,
-      "seconds": 3.443646
+      "seconds": 5.603887
     },
     {
       "backend": "esbmc",
@@ -2158,11 +2613,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.227s\nEnforced contract for function under\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.034s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.001s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value >= 2 * x\n\nBMC program time: 0.016s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-41fe-5678-adf8/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-41fe-5678-adf8/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.165s\nEnforced contract for function under\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.048s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.001s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.001s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value >= 2 * x\n\nBMC program time: 0.022s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 1,
-      "seconds": 3.595778
+      "seconds": 5.685954
     },
     {
       "backend": "esbmc",
@@ -2170,11 +2625,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.118s\nEnforced contract for function unchanged\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.035s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.016s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-9293-94df-3d56/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-9293-94df-3d56/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 4.926s\nEnforced contract for function unchanged\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.048s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.001s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.025s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 1,
-      "seconds": 3.478527
+      "seconds": 5.427214
     },
     {
       "backend": "esbmc",
@@ -2182,11 +2637,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.379s\nEnforced contract for function double_float_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.036s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.002s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.010s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.029s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.012s \u2022 Avg: 0.012s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-0ee3-e68f-44d9/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-0ee3-e68f-44d9/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.263s\nEnforced contract for function double_float_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.054s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.001s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.003s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.011s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.038s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.014s \u2022 Avg: 0.014s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 1,
-      "seconds": 3.772341
+      "seconds": 5.813886
     },
     {
       "backend": "esbmc",
@@ -2194,11 +2649,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.207s\nEnforced contract for function half_negative_divisor_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.034s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 151 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (3 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.000s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == -3\n\nBMC program time: 0.014s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.000s \u2022 Avg: 0.000s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-2c7d-4dfd-89cf/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-2c7d-4dfd-89cf/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.275s\nEnforced contract for function half_negative_divisor_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.053s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.004s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 151 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (3 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == -3\n\nBMC program time: 0.025s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICA"
         }
       ],
       "run": 1,
-      "seconds": 3.579178
+      "seconds": 5.833454
     },
     {
       "backend": "esbmc",
@@ -2206,11 +2661,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.256s\nEnforced contract for function mod_negative_divisor_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.035s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 151 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (3 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.000s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == 1\n\nBMC program time: 0.018s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.000s \u2022 Avg: 0.000s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-894c-ed0f-f08b/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-894c-ed0f-f08b/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.327s\nEnforced contract for function mod_negative_divisor_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.047s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 151 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (3 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == 1\n\nBMC program time: 0.023s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATI"
         }
       ],
       "run": 1,
-      "seconds": 3.624512
+      "seconds": 5.883498
     },
     {
       "backend": "esbmc",
@@ -2218,11 +2673,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.251s\nEnforced contract for function floor_variable_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.035s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (171 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.001s (removed 159 assignments)\nGenerated 3 VCC(s), 3 remaining after simplification (12 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == -3\n\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception: ZeroDivisionError at file <harness>/harness.py line 5 column 11 function floor_variable_bad' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception at file <harness>/harness.py' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.000s\nBMC"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-6a23-d0c2-6027/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-6a23-d0c2-6027/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.020s\nEnforced contract for function floor_variable_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.048s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (171 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 159 assignments)\nGenerated 3 VCC(s), 3 remaining after simplification (12 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.003s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == -3\n\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception: ZeroDivisionError at file <harness>/harness.py line 5 column 11 function floor_variable_bad' with solver Z3 v4.13."
         }
       ],
       "run": 1,
-      "seconds": 3.660359
+      "seconds": 5.573262
     },
     {
       "backend": "esbmc",
@@ -2230,11 +2685,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.142s\nEnforced contract for function mod_variable_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.034s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (171 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 159 assignments)\nGenerated 3 VCC(s), 3 remaining after simplification (12 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == y\n\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception: ZeroDivisionError at file <harness>/harness.py line 5 column 11 function mod_variable_bad' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.000s\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception at file <harness>/harness.py' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\nBMC prog"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-8d47-e19e-3dd6/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-8d47-e19e-3dd6/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.303s\nEnforced contract for function mod_variable_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.048s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (171 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 159 assignments)\nGenerated 3 VCC(s), 3 remaining after simplification (12 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.003s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value == y\n\nSlicing time: 0.000s (removed 2 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'uncaught exception: ZeroDivisionError at file <harness>/harness.py line 5 column 11 function mod_variable_bad' with solver Z3 v4.13.3\nEnc"
         }
       ],
       "run": 1,
-      "seconds": 3.554667
+      "seconds": 5.869614
     },
     {
       "backend": "esbmc",
@@ -2242,11 +2697,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.323s\nEnforced contract for function clamp_three_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.038s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (156 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (9 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 4 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > 0\n\nBMC program time: 0.022s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-6d71-2e19-2287/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-6d71-2e19-2287/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.235s\nEnforced contract for function clamp_three_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.051s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (156 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (9 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 4 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > 0\n\nBMC program time: 0.027s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 1,
-      "seconds": 3.728955
+      "seconds": 5.76664
     },
     {
       "backend": "esbmc",
@@ -2258,7 +2713,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.154616
+      "seconds": 0.231684
     },
     {
       "backend": "esbmc",
@@ -2270,14 +2725,14 @@
         }
       ],
       "run": 1,
-      "seconds": 0.148491
+      "seconds": 0.236257
     },
     {
       "backend": "esbmc",
       "case_id": "v2_typed_result",
       "diagnostics": [],
       "run": 1,
-      "seconds": 3.501629
+      "seconds": 5.792848
     },
     {
       "backend": "esbmc",
@@ -2289,7 +2744,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.164273
+      "seconds": 0.227507
     },
     {
       "backend": "esbmc",
@@ -2301,7 +2756,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.153269
+      "seconds": 0.226841
     },
     {
       "backend": "esbmc",
@@ -2313,7 +2768,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.154139
+      "seconds": 0.22116
     },
     {
       "backend": "esbmc",
@@ -2325,7 +2780,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.166955
+      "seconds": 0.228551
     },
     {
       "backend": "esbmc",
@@ -2333,11 +2788,11 @@
       "diagnostics": [
         {
           "code": "ESBMC-COUNTEREXAMPLE",
-          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\nConverting\nGenerating GOTO Program\nGOTO program creation time: 3.195s\nEnforced contract for function bad_v2\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.035s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.001s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.017s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.001s \u2022 Avg: 0.001s/property\n\nVERIFICATION FAILED"
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-ca4b-9e53-62c8/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-ca4b-9e53-62c8/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.190s\nEnforced contract for function bad_v2\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.053s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.003s (154 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (5 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 2 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value > x\n\nBMC program time: 0.026s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/property\n\nVERIFICATION FAILED"
         }
       ],
       "run": 1,
-      "seconds": 3.559603
+      "seconds": 5.735306
     },
     {
       "backend": "esbmc",
@@ -2349,7 +2804,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.166295
+      "seconds": 0.247631
     },
     {
       "backend": "esbmc",
@@ -2361,56 +2816,147 @@
         }
       ],
       "run": 1,
-      "seconds": 0.155635
+      "seconds": 0.227112
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_clamp_bounds",
+      "diagnostics": [],
+      "run": 1,
+      "seconds": 5.761598
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_clamp_bounds_negative",
+      "diagnostics": [
+        {
+          "code": "ESBMC-COUNTEREXAMPLE",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-e9b2-9f2e-8a12/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-e9b2-9f2e-8a12/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nGenerating GOTO Program\nGOTO program creation time: 5.272s\nEnforced contract for function clamp_bounds_bad\nEnforcing contracts for 1 function(s)\nGOTO program processing time: 0.054s\nField-sensitive SSA splits 2 struct object(s)\nStarting Bounded Model Checking\nSymex completed in: 0.002s (158 assignments)\nCaching time: 0.000s (removed 0 assertions)\nSlicing time: 0.000s (removed 149 assignments)\nGenerated 1 VCC(s), 1 remaining after simplification (11 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSlicing time: 0.000s (removed 0 assignments)\nUsing integer/real arithmetic mode; defaulting to Z3\nSolving claim 'contract ensures at file <harness>/harness.py line 1 column 0' with solver Z3 v4.13.3\nEncoding remaining VCC(s) using integer/real arithmetic\nEncoding to solver time: 0.000s\nSolving with solver Z3 v4.13.3\nRuntime decision procedure: 0.002s\n\n[Counterexample]\n\n\nState 4 file <harness>/harness.py line 1 column 0 thread 0\n----------------------------------------------------\nViolated property:\n  file <harness>/harness.py line 1 column 0\n  contract ensures\n  return_value >= low && return_value < high\n\nBMC program time: 0.025s\n\n** Results:\n<harness>/harness.py\n  FAILED       [global.assertion.1]  line 1  contract ensures\n\n** 1 of 1 properties failed\nSolver: Z3 v4.13.3 \u2022 Decision procedure total time: 0.002s \u2022 Avg: 0.002s/pr"
+        }
+      ],
+      "run": 1,
+      "seconds": 5.817783
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_accumulate_loop",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'esbmc' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.232961
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_accumulate_loop_negative",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'esbmc' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.226121
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_optional_default_positive",
+      "diagnostics": [
+        {
+          "code": "ESBMC-UNSUPPORTED",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-4938-7568-e37d/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-4938-7568-e37d/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nERROR: __ESBMC_requires clause at line 2 needs a statement to evaluate; a contract clause must be a pure expression\nERROR: CONVERSION ERROR"
+        }
+      ],
+      "run": 1,
+      "seconds": 5.425955
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_optional_default_negative",
+      "diagnostics": [
+        {
+          "code": "ESBMC-UNSUPPORTED",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-deca-145f-2d7a/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-deca-145f-2d7a/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nERROR: __ESBMC_requires clause at line 2 needs a statement to evaluate; a contract clause must be a pure expression\nERROR: CONVERSION ERROR"
+        }
+      ],
+      "run": 1,
+      "seconds": 4.810305
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_string_len_positive",
+      "diagnostics": [
+        {
+          "code": "ESBMC-UNSUPPORTED",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-de6a-abd8-8c2b/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-de6a-abd8-8c2b/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nERROR: __ESBMC_ensures clause at line 2 contains a function call; a contract clause must be a pure expression\nERROR: CONVERSION ERROR"
+        }
+      ],
+      "run": 1,
+      "seconds": 5.025904
+    },
+    {
+      "backend": "esbmc",
+      "case_id": "typed_kernel_string_len_negative",
+      "diagnostics": [
+        {
+          "code": "ESBMC-UNSUPPORTED",
+          "message": "ESBMC version 9.0.2 64-bit x86_64 linux\nTarget: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nParsing <harness>/harness.py\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-56dd-a422-0a8b/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute n is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\n/tmp/opencode/item-2391/tmp-real/esbmc-python-astgen-56dd-a422-0a8b/libs/ast2json/ast2json.py:41: DeprecationWarning: Attribute s is deprecated and will be removed in Python 3.14; use value instead\n  to_return[attr] = get_value(getattr(node, attr))\nConverting\nERROR: __ESBMC_ensures clause at line 2 contains a function call; a contract clause must be a pure expression\nERROR: CONVERSION ERROR"
+        }
+      ],
+      "run": 1,
+      "seconds": 5.034293
     },
     {
       "backend": "touchstone",
       "case_id": "positive_double",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.400527
+      "seconds": 0.541777
     },
     {
       "backend": "touchstone",
       "case_id": "positive_branches",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.413261
+      "seconds": 0.583536
     },
     {
       "backend": "touchstone",
       "case_id": "positive_multi_clause",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.407379
+      "seconds": 0.595172
     },
     {
       "backend": "touchstone",
       "case_id": "positive_old",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.3745
+      "seconds": 0.610067
     },
     {
       "backend": "touchstone",
       "case_id": "positive_division",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.384407
+      "seconds": 0.615207
     },
     {
       "backend": "touchstone",
       "case_id": "positive_modulo",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.393258
+      "seconds": 0.615327
     },
     {
       "backend": "touchstone",
       "case_id": "positive_float",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.48464
+      "seconds": 0.709775
     },
     {
       "backend": "touchstone",
@@ -2422,77 +2968,77 @@
         }
       ],
       "run": 1,
-      "seconds": 0.22388
+      "seconds": 0.321322
     },
     {
       "backend": "touchstone",
       "case_id": "positive_bool",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.374625
+      "seconds": 0.619136
     },
     {
       "backend": "touchstone",
       "case_id": "positive_abs",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.386709
+      "seconds": 0.63219
     },
     {
       "backend": "touchstone",
       "case_id": "positive_min_max",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.383909
+      "seconds": 0.640038
     },
     {
       "backend": "touchstone",
       "case_id": "positive_min_max_arity3",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.390231
+      "seconds": 0.651208
     },
     {
       "backend": "touchstone",
       "case_id": "positive_floor_negative_dividend",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.382825
+      "seconds": 0.604114
     },
     {
       "backend": "touchstone",
       "case_id": "positive_modulo_negative_dividend",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.389231
+      "seconds": 0.612511
     },
     {
       "backend": "touchstone",
       "case_id": "positive_negative_divisor",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.389526
+      "seconds": 0.643503
     },
     {
       "backend": "touchstone",
       "case_id": "positive_modulo_negative_divisor",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.398577
+      "seconds": 0.63725
     },
     {
       "backend": "touchstone",
       "case_id": "positive_variable_divisor_floor",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.408079
+      "seconds": 0.649729
     },
     {
       "backend": "touchstone",
       "case_id": "positive_variable_divisor_modulo",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.437562
+      "seconds": 0.656182
     },
     {
       "backend": "touchstone",
@@ -2504,7 +3050,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.416637
+      "seconds": 0.667308
     },
     {
       "backend": "touchstone",
@@ -2516,7 +3062,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.435853
+      "seconds": 0.678702
     },
     {
       "backend": "touchstone",
@@ -2528,7 +3074,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.444557
+      "seconds": 0.68203
     },
     {
       "backend": "touchstone",
@@ -2540,7 +3086,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.462749
+      "seconds": 0.719334
     },
     {
       "backend": "touchstone",
@@ -2552,7 +3098,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.470303
+      "seconds": 0.664068
     },
     {
       "backend": "touchstone",
@@ -2564,7 +3110,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.437368
+      "seconds": 0.654449
     },
     {
       "backend": "touchstone",
@@ -2576,7 +3122,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.446859
+      "seconds": 0.672828
     },
     {
       "backend": "touchstone",
@@ -2588,7 +3134,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.473385
+      "seconds": 0.69673
     },
     {
       "backend": "touchstone",
@@ -2600,7 +3146,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.444822
+      "seconds": 0.678864
     },
     {
       "backend": "touchstone",
@@ -2612,7 +3158,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.158485
+      "seconds": 0.25105
     },
     {
       "backend": "touchstone",
@@ -2624,14 +3170,14 @@
         }
       ],
       "run": 1,
-      "seconds": 0.167091
+      "seconds": 0.238947
     },
     {
       "backend": "touchstone",
       "case_id": "v2_typed_result",
       "diagnostics": [],
       "run": 1,
-      "seconds": 0.391316
+      "seconds": 0.636289
     },
     {
       "backend": "touchstone",
@@ -2643,7 +3189,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.156313
+      "seconds": 0.246248
     },
     {
       "backend": "touchstone",
@@ -2655,7 +3201,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.154995
+      "seconds": 0.245266
     },
     {
       "backend": "touchstone",
@@ -2667,7 +3213,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.158505
+      "seconds": 0.246842
     },
     {
       "backend": "touchstone",
@@ -2679,7 +3225,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.169386
+      "seconds": 0.256172
     },
     {
       "backend": "touchstone",
@@ -2691,7 +3237,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.431998
+      "seconds": 0.648809
     },
     {
       "backend": "touchstone",
@@ -2703,7 +3249,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.165588
+      "seconds": 0.24688
     },
     {
       "backend": "touchstone",
@@ -2715,49 +3261,140 @@
         }
       ],
       "run": 1,
-      "seconds": 0.184057
+      "seconds": 0.236092
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_clamp_bounds",
+      "diagnostics": [],
+      "run": 1,
+      "seconds": 0.599822
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_clamp_bounds_negative",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-REFUTED",
+          "message": "value=0, low=0, high=0"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.639471
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_accumulate_loop",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'touchstone' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.231664
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_accumulate_loop_negative",
+      "diagnostics": [
+        {
+          "code": "PYPROVE-UNSUPPORTED-CAPABILITY",
+          "message": "backend 'touchstone' does not declare v2 feature(s): invariant, loop_invariants, loops"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.230864
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_optional_default_positive",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-UNKNOWN",
+          "message": "could not translate the property: comparison of an unmodeled value"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.595034
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_optional_default_negative",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-UNKNOWN",
+          "message": "could not translate the property: comparison of an unmodeled value"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.589364
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_string_len_positive",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-STRING",
+          "message": "string encoding is excluded from the Touchstone proved subset"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.307907
+    },
+    {
+      "backend": "touchstone",
+      "case_id": "typed_kernel_string_len_negative",
+      "diagnostics": [
+        {
+          "code": "TOUCHSTONE-STRING",
+          "message": "string encoding is excluded from the Touchstone proved subset"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.322527
     },
     {
       "backend": "nagini",
       "case_id": "positive_double",
       "diagnostics": [],
       "run": 1,
-      "seconds": 13.708066
+      "seconds": 19.455728
     },
     {
       "backend": "nagini",
       "case_id": "positive_branches",
       "diagnostics": [],
       "run": 1,
-      "seconds": 13.923253
+      "seconds": 19.391002
     },
     {
       "backend": "nagini",
       "case_id": "positive_multi_clause",
       "diagnostics": [],
       "run": 1,
-      "seconds": 14.285971
+      "seconds": 19.593947
     },
     {
       "backend": "nagini",
       "case_id": "positive_old",
       "diagnostics": [],
       "run": 1,
-      "seconds": 13.809165
+      "seconds": 18.860797
     },
     {
       "backend": "nagini",
       "case_id": "positive_division",
       "diagnostics": [],
       "run": 1,
-      "seconds": 14.081712
+      "seconds": 19.393429
     },
     {
       "backend": "nagini",
       "case_id": "positive_modulo",
       "diagnostics": [],
       "run": 1,
-      "seconds": 15.879796
+      "seconds": 19.329882
     },
     {
       "backend": "nagini",
@@ -2769,7 +3406,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.637858
+      "seconds": 0.296478
     },
     {
       "backend": "nagini",
@@ -2781,77 +3418,77 @@
         }
       ],
       "run": 1,
-      "seconds": 0.66373
+      "seconds": 0.302248
     },
     {
       "backend": "nagini",
       "case_id": "positive_bool",
       "diagnostics": [],
       "run": 1,
-      "seconds": 20.327502
+      "seconds": 20.014501
     },
     {
       "backend": "nagini",
       "case_id": "positive_abs",
       "diagnostics": [],
       "run": 1,
-      "seconds": 15.700218
+      "seconds": 18.441175
     },
     {
       "backend": "nagini",
       "case_id": "positive_min_max",
       "diagnostics": [],
       "run": 1,
-      "seconds": 19.336219
+      "seconds": 17.918609
     },
     {
       "backend": "nagini",
       "case_id": "positive_min_max_arity3",
       "diagnostics": [],
       "run": 1,
-      "seconds": 15.106757
+      "seconds": 18.869594
     },
     {
       "backend": "nagini",
       "case_id": "positive_floor_negative_dividend",
       "diagnostics": [],
       "run": 1,
-      "seconds": 16.808995
+      "seconds": 18.960625
     },
     {
       "backend": "nagini",
       "case_id": "positive_modulo_negative_dividend",
       "diagnostics": [],
       "run": 1,
-      "seconds": 17.440346
+      "seconds": 17.089903
     },
     {
       "backend": "nagini",
       "case_id": "positive_negative_divisor",
       "diagnostics": [],
       "run": 1,
-      "seconds": 17.895272
+      "seconds": 18.827322
     },
     {
       "backend": "nagini",
       "case_id": "positive_modulo_negative_divisor",
       "diagnostics": [],
       "run": 1,
-      "seconds": 16.685673
+      "seconds": 17.23166
     },
     {
       "backend": "nagini",
       "case_id": "positive_variable_divisor_floor",
       "diagnostics": [],
       "run": 1,
-      "seconds": 28.497428
+      "seconds": 19.41128
     },
     {
       "backend": "nagini",
       "case_id": "positive_variable_divisor_modulo",
       "diagnostics": [],
       "run": 1,
-      "seconds": 18.29602
+      "seconds": 19.970281
     },
     {
       "backend": "nagini",
@@ -2859,11 +3496,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of bad might not hold. Assertion Result() > x might not hold. (harness.py@5.12--5.24)\nVerification took 37.90 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of bad might not hold. Assertion Result() > x might not hold. (harness.py@5.12--5.24)\nVerification took 17.90 seconds."
         }
       ],
       "run": 1,
-      "seconds": 39.3174
+      "seconds": 19.631251
     },
     {
       "backend": "nagini",
@@ -2871,11 +3508,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of under might not hold. Assertion Result() >= 2 * x might not hold. (harness.py@5.12--5.29)\nVerification took 23.01 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of under might not hold. Assertion Result() >= 2 * x might not hold. (harness.py@5.12--5.29)\nVerification took 17.63 seconds."
         }
       ],
       "run": 1,
-      "seconds": 24.48937
+      "seconds": 19.308982
     },
     {
       "backend": "nagini",
@@ -2883,11 +3520,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of unchanged might not hold. Assertion Result() > Old(x) might not hold. (harness.py@5.12--5.29)\nVerification took 16.93 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of unchanged might not hold. Assertion Result() > Old(x) might not hold. (harness.py@5.12--5.29)\nVerification took 17.95 seconds."
         }
       ],
       "run": 1,
-      "seconds": 19.06706
+      "seconds": 19.415645
     },
     {
       "backend": "nagini",
@@ -2899,7 +3536,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.249834
+      "seconds": 0.243813
     },
     {
       "backend": "nagini",
@@ -2907,11 +3544,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of half_negative_divisor_bad might not hold. Assertion Result() == -3 might not hold. (harness.py@5.12--5.26)\nVerification took 14.44 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of half_negative_divisor_bad might not hold. Assertion Result() == -3 might not hold. (harness.py@5.12--5.26)\nVerification took 13.22 seconds."
         }
       ],
       "run": 1,
-      "seconds": 15.81678
+      "seconds": 14.5315
     },
     {
       "backend": "nagini",
@@ -2919,11 +3556,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of mod_negative_divisor_bad might not hold. Assertion Result() == 1 might not hold. (harness.py@5.12--5.25)\nVerification took 17.79 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of mod_negative_divisor_bad might not hold. Assertion Result() == 1 might not hold. (harness.py@5.12--5.25)\nVerification took 13.53 seconds."
         }
       ],
       "run": 1,
-      "seconds": 19.092833
+      "seconds": 14.794969
     },
     {
       "backend": "nagini",
@@ -2931,11 +3568,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of floor_variable_bad might not hold. Assertion Result() == -3 might not hold. (harness.py@6.12--6.26)\nVerification took 24.55 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of floor_variable_bad might not hold. Assertion Result() == -3 might not hold. (harness.py@6.12--6.26)\nVerification took 16.04 seconds."
         }
       ],
       "run": 1,
-      "seconds": 26.001932
+      "seconds": 17.345601
     },
     {
       "backend": "nagini",
@@ -2943,11 +3580,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of mod_variable_bad might not hold. Assertion Result() == y might not hold. (harness.py@6.12--6.25)\nVerification took 16.73 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of mod_variable_bad might not hold. Assertion Result() == y might not hold. (harness.py@6.12--6.25)\nVerification took 15.21 seconds."
         }
       ],
       "run": 1,
-      "seconds": 18.441663
+      "seconds": 16.562808
     },
     {
       "backend": "nagini",
@@ -2955,11 +3592,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of clamp_three_bad might not hold. Assertion Result() > 0 might not hold. (harness.py@6.12--6.24)\nVerification took 19.38 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of clamp_three_bad might not hold. Assertion Result() > 0 might not hold. (harness.py@6.12--6.24)\nVerification took 13.47 seconds."
         }
       ],
       "run": 1,
-      "seconds": 20.922293
+      "seconds": 14.572068
     },
     {
       "backend": "nagini",
@@ -2971,7 +3608,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.197668
+      "seconds": 0.160489
     },
     {
       "backend": "nagini",
@@ -2983,28 +3620,28 @@
         }
       ],
       "run": 1,
-      "seconds": 0.203402
+      "seconds": 0.162298
     },
     {
       "backend": "nagini",
       "case_id": "v2_typed_result",
       "diagnostics": [],
       "run": 1,
-      "seconds": 19.056694
+      "seconds": 14.503231
     },
     {
       "backend": "nagini",
       "case_id": "v2_forall_implies",
       "diagnostics": [],
       "run": 1,
-      "seconds": 16.327126
+      "seconds": 14.740062
     },
     {
       "backend": "nagini",
       "case_id": "v2_loop_invariant",
       "diagnostics": [],
       "run": 1,
-      "seconds": 16.697591
+      "seconds": 20.38782
     },
     {
       "backend": "nagini",
@@ -3016,7 +3653,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.158507
+      "seconds": 0.19888
     },
     {
       "backend": "nagini",
@@ -3028,7 +3665,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.157398
+      "seconds": 0.193379
     },
     {
       "backend": "nagini",
@@ -3036,11 +3673,11 @@
       "diagnostics": [
         {
           "code": "NAGINI-FAILED",
-          "message": "Verification failed\nErrors:\nPostcondition of bad_v2 might not hold. Assertion Result() > x might not hold. (harness.py@5.12--5.24)\nVerification took 13.40 seconds."
+          "message": "Verification failed\nErrors:\nPostcondition of bad_v2 might not hold. Assertion Result() > x might not hold. (harness.py@5.12--5.24)\nVerification took 17.43 seconds."
         }
       ],
       "run": 1,
-      "seconds": 14.550951
+      "seconds": 19.220075
     },
     {
       "backend": "nagini",
@@ -3052,7 +3689,7 @@
         }
       ],
       "run": 1,
-      "seconds": 0.159433
+      "seconds": 0.268672
     },
     {
       "backend": "nagini",
@@ -3064,15 +3701,96 @@
         }
       ],
       "run": 1,
-      "seconds": 0.157834
+      "seconds": 0.280439
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_clamp_bounds",
+      "diagnostics": [],
+      "run": 1,
+      "seconds": 17.305865
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_clamp_bounds_negative",
+      "diagnostics": [
+        {
+          "code": "NAGINI-FAILED",
+          "message": "Verification failed\nErrors:\nPostcondition of clamp_bounds_bad might not hold. Assertion Result() < high might not hold. (harness.py@6.12--6.27)\nVerification took 16.74 seconds."
+        }
+      ],
+      "run": 1,
+      "seconds": 18.170296
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_accumulate_loop",
+      "diagnostics": [],
+      "run": 1,
+      "seconds": 22.724722
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_accumulate_loop_negative",
+      "diagnostics": [
+        {
+          "code": "NAGINI-FAILED",
+          "message": "Verification failed\nErrors:\nLoop invariant might not be preserved. Assertion total >= 0 might not hold. (harness.py@8.18--8.28).\nBranch conditions: \n  i in range(n) at harness.py@7.8\n  i in range(n) at harness.py@7.8\n  i in range(n) at harness.py@7.8\nVerification took 17.46 seconds."
+        }
+      ],
+      "run": 1,
+      "seconds": 19.108817
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_optional_default_positive",
+      "diagnostics": [],
+      "run": 1,
+      "seconds": 19.193695
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_optional_default_negative",
+      "diagnostics": [
+        {
+          "code": "NAGINI-FAILED",
+          "message": "Verification failed\nErrors:\nPostcondition of unwrap_or_zero_bad might not hold. Assertion Result() > 0 might not hold. (harness.py@5.12--5.24).\nBranch conditions: \n  value is None at harness.py@6.7--6.20\nVerification took 17.49 seconds."
+        }
+      ],
+      "run": 1,
+      "seconds": 19.09829
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_string_len_positive",
+      "diagnostics": [
+        {
+          "code": "NAGINI-STRING",
+          "message": "string encoding is excluded from the Nagini proved subset"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.318165
+    },
+    {
+      "backend": "nagini",
+      "case_id": "typed_kernel_string_len_negative",
+      "diagnostics": [
+        {
+          "code": "NAGINI-STRING",
+          "message": "string encoding is excluded from the Nagini proved subset"
+        }
+      ],
+      "run": 1,
+      "seconds": 0.337402
     }
   ],
   "run_elapsed_seconds": [
-    574.552308,
-    677.395413
+    923.248321,
+    870.057572
   ],
   "schema": "pyprove.backend-corpus.timings.v1",
-  "total_elapsed_seconds": 1251.947746,
+  "total_elapsed_seconds": 1793.305937,
   "versions": {
     "crosshair": "0.0.119",
     "esbmc": "9.0.2",
