@@ -27,3 +27,8 @@ def test_real_backend_script_and_gate_match_new_status() -> None:
     gate = (REPO_ROOT / "scripts" / "check-gates.sh").read_text(encoding="utf-8")
     assert "PYTHONWARNINGS=default uv run --frozen python scripts/run_real_backends.py" in gate
     assert "PYTHONWARNINGS=default uv run --frozen python scripts/run_backend_corpus.py --real" in gate
+
+
+def test_gate_real_corpus_wall_budget() -> None:
+    gate = (REPO_ROOT / "scripts" / "check-gates.sh").read_text(encoding="utf-8")
+    assert "scripts/run_backend_corpus.py --real --max-wall-seconds 1800" in gate
