@@ -288,6 +288,7 @@ field access, struct returns and pure-contract calls) are listed explicitly in
   [docs/cache.md](docs/cache.md), [docs/rules.md](docs/rules.md),
   [docs/ci.md](docs/ci.md), [docs/sarif.md](docs/sarif.md),
   [docs/stability.md](docs/stability.md), [docs/benchmarks.md](docs/benchmarks.md),
+  [docs/benchmarks/benchmark-report.md](docs/benchmarks/benchmark-report.md),
   [docs/verification.md](docs/verification.md),
   [docs/test-retirement.md](docs/test-retirement.md) and
   [docs/adr/README.md](docs/adr/README.md).

@@ -36,6 +36,7 @@ replace them.
 | v2 backend corpus matrix | [research/backend-corpus-matrix-v2.md](research/backend-corpus-matrix-v2.md) |
 | Typed-kernel backend probe | [research/typed-kernel-probe.md](research/typed-kernel-probe.md) |
 | Benchmark scope and contracts | [benchmarks.md](benchmarks.md) |
+| Reproducible public benchmark report | [benchmarks/benchmark-report.md](benchmarks/benchmark-report.md) |
 
 ## Operations and project process
 
