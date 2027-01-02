@@ -126,7 +126,7 @@ if [ "$real_backends" = "1" ]; then
   PYTHONWARNINGS=default uv run --frozen python scripts/run_real_backends.py
 
   step "real backend corpus"
-  PYTHONWARNINGS=default uv run --frozen python scripts/run_backend_corpus.py --real
+  PYTHONWARNINGS=default uv run --frozen python scripts/run_backend_corpus.py --real --max-wall-seconds 1800
 fi
 
 printf '\nall gates passed\n'

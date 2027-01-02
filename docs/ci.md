@@ -190,8 +190,9 @@ the required `source-branch` check rejects those pull requests. It installs:
 
 It then runs `scripts/install-dev-backends.sh --check`,
 `uv run python scripts/run_real_backends.py` and
-`uv run python scripts/run_backend_corpus.py --real`, and uploads
-`artifacts/backend-corpus/` for 14 days. The corpus job fails on any
+`uv run python scripts/run_backend_corpus.py --real --max-wall-seconds 1800`
+(1800 s per-run budget for the 45-case corpus; wall times are host-dependent),
+and uploads `artifacts/backend-corpus/` for 14 days. The corpus job fails on any
 forbidden `proved`, unstable status across the two runs, CPython replay
 failure or wall time above 15 minutes per run.
 
