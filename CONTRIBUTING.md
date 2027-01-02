@@ -39,6 +39,8 @@ Before opening a pull request:
 
 ## Review and merge
 
+- Release managers follow the [release checklist](docs/release-checklist.md);
+  publishing requires explicit owner approval.
 - Keep your pull request rebased on `dev` with no merge commits.
 - Address review comments and make sure the required checks pass.
 - Pull requests are merged with Rebase and merge; squash and merge commits are

@@ -75,6 +75,9 @@ Until then, the owner exception is explicit; no bypass actors are configured.
 
 ## Pull request and release flow
 
+The release checklist in [release-checklist.md](release-checklist.md) ties
+semver, gates, artifacts and explicit publish approval to this flow.
+
 1. Feature or fix pull request targets `dev`; required hermetic checks must
    pass and the branch must be rebased on `dev` (no merge commits).
 2. Release preparation is a pull request to `dev` that updates the version
